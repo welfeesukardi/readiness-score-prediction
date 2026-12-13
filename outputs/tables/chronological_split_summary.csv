@@ -1,0 +1,4 @@
+Split,Tanggal Mulai,Tanggal Akhir,Jumlah Baris,Proporsi (%),Mean Readiness,Std Readiness
+Training,2020-01-10,2021-06-22,10218,70.07,6.843,1.393
+Validation,2021-06-23,2021-09-11,2186,14.99,6.824,1.499
+Testing,2021-09-12,2021-12-31,2178,14.94,6.547,1.699

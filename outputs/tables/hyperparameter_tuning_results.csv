@@ -1,0 +1,10 @@
+Algoritma,Skenario,Best CV RMSE,Default Val RMSE,Tuned Val RMSE,Default Val R2,Tuned Val R2,Tuned Train R2,Best Params
+Random Forest,Seluruh Fitur (TL + Wellness),0.9472,0.9596,0.9454,0.5901,0.6021,0.6385,"n_estimators=150, min_samples_split=20, min_samples_leaf=10, max_features=0.7, max_depth=8"
+Random Forest,Fitur Training Load Saja,1.3576,1.4834,1.4691,0.0205,0.0392,0.0775,"n_estimators=300, min_samples_split=5, min_samples_leaf=4, max_features=log2, max_depth=5"
+Random Forest,Fitur Wellness Saja,0.9839,1.0396,1.0045,0.5188,0.5509,0.5721,"n_estimators=150, min_samples_split=20, min_samples_leaf=10, max_features=0.7, max_depth=8"
+Decision Tree,Seluruh Fitur (TL + Wellness),1.0071,1.3869,0.9983,0.1437,0.5563,0.5143,"min_samples_split=10, min_samples_leaf=30, max_depth=12, ccp_alpha=0.005"
+Decision Tree,Fitur Training Load Saja,1.3821,2.098,1.4848,-0.9594,0.0185,0.0149,"min_samples_split=20, min_samples_leaf=20, max_depth=3, ccp_alpha=0.02"
+Decision Tree,Fitur Wellness Saja,1.0154,1.4917,1.0348,0.0095,0.5233,0.4895,"min_samples_split=10, min_samples_leaf=30, max_depth=12, ccp_alpha=0.005"
+KNN,Seluruh Fitur (TL + Wellness),1.0804,1.1274,1.1068,0.4342,0.4547,1.0,"scaler=StandardScaler, knn__weights=distance, knn__n_neighbors=31, knn__metric=euclidean"
+KNN,Fitur Training Load Saja,1.3618,1.5707,1.4756,-0.0983,0.0307,0.9958,"scaler=StandardScaler, knn__weights=distance, knn__n_neighbors=61, knn__metric=euclidean"
+KNN,Fitur Wellness Saja,1.0197,1.1106,1.0559,0.4509,0.5037,0.9978,"scaler=StandardScaler, knn__weights=distance, knn__n_neighbors=61, knn__metric=euclidean"

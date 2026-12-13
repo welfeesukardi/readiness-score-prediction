@@ -1,0 +1,16 @@
+Variabel,Kelompok,Data Terisi,Data Kosong,Missing (%),Jumlah Nilai Nol,Nilai Nol (% Total),Nilai Nol (% Terisi)
+fatigue,Wellness,16992,19558,53.51,0,0.0,0.0
+mood,Wellness,16999,19551,53.49,0,0.0,0.0
+sleep_duration,Wellness,16981,19569,53.54,0,0.0,0.0
+sleep_quality,Wellness,16994,19556,53.5,0,0.0,0.0
+soreness,Wellness,16999,19551,53.49,0,0.0,0.0
+stress,Wellness,16997,19553,53.5,0,0.0,0.0
+readiness,Target,16997,19553,53.5,0,0.0,0.0
+acwr,Training Load,36550,0,0.0,15429,42.21,42.21
+atl,Training Load,36550,0,0.0,15429,42.21,42.21
+ctl28,Training Load,36550,0,0.0,12904,35.31,35.31
+ctl42,Training Load,36550,0,0.0,12067,33.02,33.02
+daily_load,Training Load,36550,0,0.0,22359,61.17,61.17
+monotony,Training Load,36550,0,0.0,15429,42.21,42.21
+strain,Training Load,36550,0,0.0,15429,42.21,42.21
+weekly_load,Training Load,36550,0,0.0,15429,42.21,42.21

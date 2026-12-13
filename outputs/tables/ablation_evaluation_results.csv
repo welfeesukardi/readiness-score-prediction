@@ -1,0 +1,12 @@
+Algoritma,Skenario,Jumlah Fitur,MAE,RMSE,R2
+Baseline (Mean),Baseline,0,1.275,1.7241,-0.0297
+Baseline (Naive Lag-1),Baseline,1,0.7952,1.286,0.4271
+Random Forest,Seluruh Fitur (TL + Wellness),41,0.7136,1.0553,0.6143
+Random Forest,Fitur Training Load Saja,26,1.2282,1.6796,0.0228
+Random Forest,Fitur Wellness Saja,15,0.7542,1.0881,0.5899
+Decision Tree,Seluruh Fitur (TL + Wellness),41,0.7753,1.1253,0.5614
+Decision Tree,Fitur Training Load Saja,26,1.2417,1.7026,-0.0041
+Decision Tree,Fitur Wellness Saja,15,0.7938,1.1419,0.5483
+KNN,Seluruh Fitur (TL + Wellness),41,0.7991,1.1246,0.5619
+KNN,Fitur Training Load Saja,26,1.2519,1.6882,0.0127
+KNN,Fitur Wellness Saja,15,0.7952,1.1289,0.5586

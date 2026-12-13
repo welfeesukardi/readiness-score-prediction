@@ -1,0 +1,16 @@
+Variabel,Rentang Aktual,Di Luar Domain,Q1,Q3,IQR,Batas Bawah,Batas Atas,Total Outlier IQR,Outlier IQR (%),Kategori & Keputusan
+fatigue,1.00 – 5.00,0,3.0,3.0,0.0,3.0,3.0,5914,34.8,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+mood,1.00 – 5.00,0,3.0,4.0,1.0,1.5,5.5,17,0.1,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+sleep_duration,1.00 – 12.00,0,7.5,9.0,1.5,5.25,11.25,212,1.25,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+sleep_quality,1.00 – 5.00,0,3.0,4.0,1.0,1.5,5.5,54,0.32,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+soreness,1.00 – 5.00,0,2.0,3.0,1.0,0.5,4.5,212,1.25,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+stress,1.00 – 5.00,0,3.0,4.0,1.0,1.5,5.5,49,0.29,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+readiness,1.00 – 10.00,0,6.0,8.0,2.0,3.0,11.0,157,0.92,Skala Ordinal Valid (Wellness/Target) → Dipertahankan
+acwr,0.00 – 4.00,0,0.0,1.084,1.084,-1.626,2.711,1054,2.88,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+atl,0.00 – 965.71,0,0.0,361.43,361.43,-542.145,903.575,2,0.01,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+ctl28,0.00 – 713.57,0,0.0,347.5,347.5,-521.25,868.75,0,0.0,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+ctl42,0.00 – 664.05,0,0.0,344.76,344.76,-517.14,861.9,0,0.0,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+daily_load,0.00 – 3420.00,0,0.0,360.0,360.0,-540.0,900.0,1028,2.81,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+monotony,0.00 – 8.75,0,0.0,1.29,1.29,-1.935,3.225,152,0.42,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+strain,0.00 – 34475.00,0,0.0,3266.0,3266.0,-4899.0,8165.0,833,2.28,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
+weekly_load,0.00 – 6760.00,0,0.0,2530.0,2530.0,-3795.0,6325.0,2,0.01,Beban Latihan Right-Skewed (Fisiologis) → Dipertahankan
