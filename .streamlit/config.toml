@@ -1,0 +1,152 @@
+# Matchday Sports Analytics Theme (Dual-Mode Light / Dark)
+# Deep tactical navy, grounded stadium pitch emerald, warm matchday gold,
+# and clear cobalt — vivid & structured without neon or AI-slop clutter.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Fira Sans':https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'Fira Code':https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["27px", "20px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 700, 600, 600, 500, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#0F7A5A"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EDF2F7"
+codeBackgroundColor = "#E6EEF6"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+borderColor = "#D8E1EC"
+codeTextColor = "#1E293B"
+greenColor = "#0F7A5A"
+redColor = "#C53B3B"
+yellowColor = "#D97706"
+orangeColor = "#D97706"
+blueColor = "#2563EB"
+violetColor = "#6D5BD0"
+grayColor = "#64748B"
+chartCategoricalColors = [
+    "#0F7A5A",
+    "#D97706",
+    "#2563EB",
+    "#C53B3B",
+    "#6D5BD0",
+    "#0284C7",
+    "#64748B",
+    "#0D9488",
+]
+chartSequentialColors = [
+    "#ECFDF5",
+    "#D1FAE5",
+    "#A7F3D0",
+    "#6EE7B7",
+    "#34D399",
+    "#10B981",
+    "#059669",
+    "#0F7A5A",
+    "#065F46",
+    "#064E3B",
+]
+chartDivergingColors = [
+    "#9B2C2C",
+    "#C53B3B",
+    "#DC6868",
+    "#EC9B9B",
+    "#F8D4D4",
+    "#DBEAFE",
+    "#93C5FD",
+    "#3B82F6",
+    "#2563EB",
+    "#1E40AF",
+]
+dataframeBorderColor = "#D8E1EC"
+dataframeHeaderBackgroundColor = "#E8EEF5"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#22A97A"
+backgroundColor = "#0D1520"
+secondaryBackgroundColor = "#162233"
+codeBackgroundColor = "#1E2D42"
+textColor = "#F1F5F9"
+linkColor = "#5B9CF6"
+borderColor = "#26364D"
+codeTextColor = "#CBD5E1"
+greenColor = "#22C58B"
+redColor = "#E05A5A"
+yellowColor = "#F5A623"
+orangeColor = "#F5A623"
+blueColor = "#5B9CF6"
+violetColor = "#9B8AFB"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#22C58B",
+    "#F5A623",
+    "#5B9CF6",
+    "#E05A5A",
+    "#9B8AFB",
+    "#38BDF8",
+    "#94A3B8",
+    "#FB923C",
+]
+chartSequentialColors = [
+    "#132638",
+    "#163344",
+    "#184351",
+    "#1A555F",
+    "#1B696B",
+    "#1C7E76",
+    "#1E947F",
+    "#22A97A",
+    "#47C798",
+    "#86E2BE",
+]
+chartDivergingColors = [
+    "#E05A5A",
+    "#C94D50",
+    "#9E3E46",
+    "#6B313B",
+    "#3A2530",
+    "#1E3148",
+    "#294970",
+    "#36649B",
+    "#4780C7",
+    "#5B9CF6",
+]
+dataframeBorderColor = "#26364D"
+dataframeHeaderBackgroundColor = "#1C2A3E"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.sidebar]
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+
+[theme.light.sidebar]
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#D8E1EC"
+primaryColor = "#0F7A5A"
+linkColor = "#1D4ED8"
+
+[theme.dark.sidebar]
+backgroundColor = "#0A111A"
+secondaryBackgroundColor = "#162233"
+codeBackgroundColor = "#1E2D42"
+textColor = "#F1F5F9"
+borderColor = "#26364D"
+primaryColor = "#22A97A"
+linkColor = "#5B9CF6"
