@@ -145,7 +145,6 @@ readiness-score-prediction/
 - Midoglu, C., et al. (2024). *A large-scale multivariate soccer athlete health, performance, and position monitoring dataset*. Scientific Data, 11, 553. https://doi.org/10.1038/s41597-024-03386-x
 - Perri, E., et al. (2021). *Relationship Between Wellness Index and Internal Training Load in Soccer: Application of a Machine Learning Model*. IJSPP. https://doi.org/10.1123/ijspp.2020-0093
 - Rossi, A., et al. (2022). *Wellness Forecasting by External and Internal Workloads in Elite Soccer Players: A Machine Learning Approach*. Frontiers in Physiology, 13, 896928. https://doi.org/10.3389/fphys.2022.896928
-- Mateus, N., et al. (2021). *In-season training responses and perceived wellbeing and recovery status in professional soccer players*. PLOS ONE. https://doi.org/10.1371/journal.pone.0254655
 - Campbell, P. G., et al. (2021). *Analysing the predictive capacity and dose-response of wellness in load monitoring*. Journal of Sports Sciences, 39(12), 1339–1347. https://doi.org/10.1080/02640414.2020.1870303
 - Mandorino, M., et al. (2022). *Analysis of Relationship between Training Load and Recovery Status in Adult Soccer Players: a Machine Learning Approach*. IJCSS, 21(2). https://doi.org/10.2478/ijcss-2022-0007
 - Breiman, L., Friedman, J., Olshen, R. A., & Stone, C. J. (1984). *Classification and Regression Trees*. Wadsworth International Group.
